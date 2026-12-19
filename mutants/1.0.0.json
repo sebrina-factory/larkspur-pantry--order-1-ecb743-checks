@@ -1,0 +1,75 @@
+{
+  "helpers": {
+    "is_thursday_cutoff_met": {
+      "planted": 5,
+      "caught": 5,
+      "mutants": [
+        {
+          "change": "line 11: Lt -> LtE",
+          "caught": true
+        },
+        {
+          "change": "line 13: Eq -> NotEq",
+          "caught": true
+        },
+        {
+          "change": "line 14: Lt -> LtE",
+          "caught": true
+        },
+        {
+          "change": "line 14: 18 -> 19",
+          "caught": true
+        },
+        {
+          "change": "line 14: 0 -> 1",
+          "caught": true
+        }
+      ]
+    },
+    "is_saturday_cutoff_met": {
+      "planted": 6,
+      "caught": 3,
+      "mutants": [
+        {
+          "change": "line 11: Lt -> LtE",
+          "caught": true
+        },
+        {
+          "change": "line 13: Eq -> NotEq",
+          "caught": true
+        },
+        {
+          "change": "line 14: Or -> And",
+          "caught": true
+        },
+        {
+          "change": "line 14: Lt -> LtE",
+          "caught": false
+        },
+        {
+          "change": "line 14: 18 -> 19",
+          "caught": false
+        },
+        {
+          "change": "line 14: And -> Or",
+          "caught": false
+        }
+      ]
+    },
+    "can_swap_meal": {
+      "planted": 0,
+      "caught": 0,
+      "mutants": []
+    },
+    "get_missing_item_refund_amount": {
+      "planted": 0,
+      "caught": 0,
+      "mutants": []
+    }
+  },
+  "planted": 11,
+  "caught": 8,
+  "version": "1.0.0",
+  "order_id": "larkspur-order-1",
+  "run_id": "01a28e8a-346e-718d-9a23-cbf1d5ecb743"
+}
